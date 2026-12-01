@@ -9,7 +9,7 @@ Data Analyst certificado con base en matemáticas y estadística (Ingeniería Qu
 
 ## 🔭 En qué estoy ahora
 
-- 🎓 Cursando el Diplomado en **Python para Ciencia de Datos e IA** (UTN)
+- 🎓 Completé el Diplomado en **Python para Ciencia de Datos e IA** (UTN, 2026)
 - 📐 Retomando **Ingeniería Química** en la UTN Mendoza
 - 🔎 Buscando mi primera oportunidad como **Data Analyst**, idealmente en industria o procesos
 
