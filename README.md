@@ -9,9 +9,10 @@ Data Analyst certificado con base en matemáticas y estadística (Ingeniería Qu
 
 ## 🔭 En qué estoy ahora
 
-- 🎓 Completé el Diplomado en **Python para Ciencia de Datos e IA** (UTN, 2026)
-- 📐 Retomando **Ingeniería Química** en la UTN Mendoza
-- 🔎 Buscando mi primera oportunidad como **Data Analyst**, idealmente en industria o procesos
+- 🎓 Completé el Diplomado **Python para Ciencia de Datos e IA** (UTN, 2026)
+- 📊 Terminé la certificación de **Data Analyst** (Digital House, 2026)
+- 📐 Estudio **Ingeniería Química** en la UTN Facultad Regional Mendoza
+- 🔎 Busco mi primera oportunidad como **Data Analyst**, idealmente en industria o procesos
 
 ---
 
@@ -25,6 +26,7 @@ Data Analyst certificado con base en matemáticas y estadística (Ingeniería Qu
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)
 
 **Visualización:** Matplotlib · Seaborn · Power BI
 **Metodología:** ETL · EDA · Storytelling con datos
@@ -49,6 +51,7 @@ Proyecto final de la certificación de Data Analytics en Digital House, **aproba
 
 ## 📜 Certificaciones
 
+- **Diplomado Python & Inteligencia Artificial** — UTN-FRD & Instituto Linux (2026)
 - **Data Analyst** — Digital House (2026)
 - **Bases de Datos** — Academia Digitalers / Educación IT (2026)
 - **Excel Avanzado aplicado a Negocios** — Universidad Austral (2026)
