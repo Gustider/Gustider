@@ -62,12 +62,6 @@ Proyecto final de la certificación de Data Analytics en Digital House, **aproba
 
 ---
 
-## 💬 Un poco más sobre mí
-
-Antes de los datos pasé más de 5 años en gastronomía, y llegué a Jefe de Barra. Ahí aprendí a liderar equipos, planificar stock, costear y resolver problemas bajo presión. Hoy llevo esas habilidades al análisis de datos: comunicar resultados con claridad y trabajar bien en equipo.
-
----
-
 ## 📫 Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gusties)
