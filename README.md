@@ -56,7 +56,6 @@ Proyecto final de la certificación de Data Analytics en Digital House, **aproba
 - **Data Analyst** — Digital House (2026)
 - **Bases de Datos** — Academia Digitalers / Educación IT (2026)
 - **Excel Avanzado aplicado a Negocios** — Universidad Austral (2026)
-- **Fundamentos de Excel para Negocios** — Universidad Austral (2026)
 - **Introducción a Power BI** — Fundación YPF (2025)
 - **SQL Interactivo** — Desafío LATAM (2025)
 
